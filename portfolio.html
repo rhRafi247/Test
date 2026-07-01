@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">R.H.<span>Rafi</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="close-menu" aria-label="Close menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Portfolio Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title animate-fade-up">My Portfolio</h1>
+            <p class="page-subtitle animate-fade-up" style="animation-delay: 0.1s;">A showcase of my recent web design and development projects.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="portfolio-items">
+                <!-- Project 1 -->
+                <div class="portfolio-item animate-fade-up" data-category="web-design">
+                    <div class="portfolio-image">
+                        <img src="img/Modern-Finance-Website.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Modern Finance Website</h3>
+                        <p>A responsive website for a financial services company with interactive dashboards and data visualization.</p>
+                        <div class="portfolio-tags">
+                            <span>Web Design</span>
+                            <span>Responsive</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item animate-fade-up" style="animation-delay: 0.1s;" data-category="development">
+                    <div class="portfolio-image">
+                        <img src="img/Fashion E-commerce.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>Full-featured online store with product catalog, shopping cart, and secure checkout system.</p>
+                        <div class="portfolio-tags">
+                            <span>Development</span>
+                            <span>E-commerce</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item animate-fade-up" style="animation-delay: 0.2s;" data-category="web-design">
+                    <div class="portfolio-image">
+                        <img src="img/Travel Agency.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Travel Agency Website</h3>
+                        <p>Vibrant and engaging website for a travel agency with destination guides and booking functionality.</p>
+                        <div class="portfolio-tags">
+                            <span>Web Design</span>
+                            <span>Responsive</span>
+                            <span>Booking System</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item animate-fade-up" style="animation-delay: 0.3s;" data-category="ecommerce">
+                    <div class="portfolio-image">
+                        <img src="img/Fashion E-commerce.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Fashion E-commerce</h3>
+                        <p>Stylish online clothing store with advanced filtering, size guides, and wishlist functionality.</p>
+                        <div class="portfolio-tags">
+                            <span>E-commerce</span>
+                            <span>UI/UX</span>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-item animate-fade-up" style="animation-delay: 0.4s;" data-category="development">
+                    <div class="portfolio-image">
+                        <img src="img/Health & Fitness App.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Health & Fitness App</h3>
+                        <p>Progressive web application for tracking workouts, nutrition, and health metrics with data visualization.</p>
+                        <div class="portfolio-tags">
+                            <span>Development</span>
+                            <span>PWA</span>
+                            <span>Data Visualization</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-item animate-fade-up" style="animation-delay: 0.5s;" data-category="web-design">
+                    <div class="portfolio-image">
+                        <img src="img/Restaurant.jpg" alt="">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="view-project">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Restaurant Website</h3>
+                        <p>Modern restaurant website with online menu, reservation system, and food ordering capabilities.</p>
+                        <div class="portfolio-tags">
+                            <span>Web Design</span>
+                            <span>Responsive</span>
+                            <span>Booking System</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Testimonials</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"R.H. Rafi delivered an outstanding website that exceeded our expectations. His attention to detail and technical expertise resulted in a beautiful, functional site that has significantly increased our online conversions."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Marketing Director, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Working with R.H. Rafi was a pleasure from start to finish. He understood our vision perfectly and translated it into a website that truly represents our brand. The site is not only beautiful but also performs exceptionally well."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Founder, Creative Agency</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"R.H. Rafi rebuilt our e-commerce platform from the ground up. The new site is faster, more user-friendly, and has increased our sales by 35%. His expertise in both design and development made the entire process smooth and efficient."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Jessica Williams</h4>
+                            <span>CEO, Fashion Retail</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-fade-up">
+                <h2>Have a Project in Mind?</h2>
+                <p>Let's discuss your next web design or development project.</p>
+                <a href="contact.html" class="btn btn-primary">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <a href="index.html" class="logo">R.H.<span>Rafi</span></a>
+                    <p>Web Designer & Developer creating digital experiences that make an impact.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect With Me</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> R.H. Rafi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
